@@ -6,6 +6,12 @@ I help businesses and teams save time and increase revenue by turning LLM capabi
 
 ---
 
+### Featured Projects
+- **[Field Shift Egypt](https://github.com/yamanydev/field-shift-egypt)** ([Live App](https://field-shift-egypt.vercel.app)) — Bilingual (EN/AR) agricultural decision-support platform combining live NASA Earth observations (POWER, GIBS, CMR), soil inputs, and weighted crop-rotation scoring. Built with **Python, Flask, SQLite, JavaScript, Leaflet, Chart.js, Pytest (100+ unit & live tests), and Playwright**.
+- **[Astronaut Health Monitor](https://github.com/yamanydev/astronaut-health-monitor)** ([Live Demo](https://astronaut-health-monitor.vercel.app)) — Interactive dashboard monitoring 7 vital signs across mission scenarios with realtime charts, body map, themes, and CSV export. Built with **React 19, Vite, and Chart.js**.
+
+---
+
 ### What I Build
 - **Full-Stack Web Applications** — Modern interfaces and scalable backends with **Next.js (TypeScript)**, **Python (FastAPI)**, and **Supabase / PostgreSQL**, deployed on **Vercel** & **Render**.
 - **RAG & Knowledge Systems** — Document chunking, embeddings, and semantic retrieval with **`pgvector`** and **Pinecone** for accurate, citation-backed Q&A.
